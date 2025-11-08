@@ -1,0 +1,57 @@
+#counterDisplay{
+    display: block;
+    font-size: 10rem;
+    text-align: center;
+
+}
+.buttonContaner button{
+    border: black 1px solid;
+margin: 20px;
+font-size: 2em;
+ padding: 16px;
+}
+.buttonContaner{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+   
+
+}
+h1{
+    text-align: center;
+}
+.commentsc{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+     align-items: center;
+
+}
+.commentsc * {
+    margin: 16px;
+    font-size: 1.5em;
+    padding: 8px;
+
+}
+.commentB button{
+
+}
+body{
+    background-color: bisque;
+}
+button{
+    cursor: pointer;
+}
+ul {
+      list-style-type: none;
+      padding: 0;
+    }
+    li {
+      background-color: rgb(255, 233, 206);
+      padding: 8px;
+      border-radius: 5px;
+      margin: 5px auto;
+      width: 60%;
+      font-size: 1em;
+    }
